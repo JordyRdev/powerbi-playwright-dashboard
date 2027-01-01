@@ -1,0 +1,14 @@
+{
+  "run_id": "53211748826",
+  "run_attempt": "1",
+  "run_number": "159",
+  "event": "schedule",
+  "ref": "refs/heads/main",
+  "sha": "d1efa6976551d92437d9d50025be3d3025ec0e8f",
+  "run_url": "https://github.com/JordyRdev/powerbi-playwright-dashboard/actions/runs/53211748826",
+  "result": "success",
+  "playwright": "1.64.1",
+  "image": "mcr.microsoft.com/playwright:v1.64.1-noble",
+  "merged_at": "2027-01-01T22:51:54Z",
+  "shard_count": 4
+}
